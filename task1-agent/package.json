@@ -1,0 +1,11 @@
+
+{
+  "name": "personal-expense-agent",
+  "version": "1.0.0",
+  "description": "AI-powered Personal Expense Agent using Node.js",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+  "start": "node --env-file=.env index.js"
+}
+}

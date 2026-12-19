@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "amount": 250,
+    "category": "food",
+    "note": "Lunch",
+    "date": "2026-12-19"
+  },
+  {
+    "id": 2,
+    "amount": 250,
+    "category": "food",
+    "note": "",
+    "date": "2026-12-19"
+  },
+  {
+    "id": 3,
+    "amount": 1200,
+    "category": "transport",
+    "note": "",
+    "date": "2026-12-19"
+  },
+  {
+    "id": 4,
+    "amount": 300,
+    "category": "food",
+    "note": "",
+    "date": "2026-12-19"
+  },
+  {
+    "id": 5,
+    "amount": 450,
+    "category": "transport",
+    "note": "",
+    "date": "2026-12-19"
+  },
+  {
+    "id": 6,
+    "amount": 20,
+    "category": "food",
+    "note": "",
+    "date": "2026-12-19"
+  },
+  {
+    "id": 7,
+    "amount": 1200,
+    "category": "transport",
+    "note": "",
+    "date": "2026-12-19"
+  },
+  {
+    "id": 8,
+    "amount": 300,
+    "category": "food",
+    "note": "",
+    "date": "2026-12-19"
+  },
+  {
+    "id": 9,
+    "amount": 365,
+    "category": "food",
+    "note": "eat",
+    "date": "2026-12-19"
+  },
+  {
+    "id": 10,
+    "amount": 500,
+    "category": "food",
+    "note": "MCP Inspector Test",
+    "date": "2026-12-19"
+  },
+  {
+    "id": 11,
+    "amount": 550,
+    "category": "food",
+    "note": "mcp inspect test",
+    "date": "2026-12-19"
+  },
+  {
+    "id": 12,
+    "amount": 500,
+    "category": "food",
+    "note": "",
+    "date": "2026-12-19"
+  },
+  {
+    "id": 13,
+    "amount": 200,
+    "category": "food",
+    "note": "",
+    "date": "2026-12-19"
+  },
+  {
+    "id": 14,
+    "amount": 100,
+    "category": "food",
+    "note": "Invalid test",
+    "date": "2026-12-19"
+  }
+]
